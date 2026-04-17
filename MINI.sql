@@ -41,3 +41,10 @@ SELECT * FROM Products;
 
 SELECT * FROM Products WHERE stock > 15;
 
+
+SELECT * FROM Products WHERE price >= 1000000 AND price <= 25000000;
+
+SELECT * FROM Products WHERE not product_name = 'iPhone 15' AND stock > 0;
+
+SELECT * FROM Products WHERE not category_id = 1 AND price > 500000;
+
